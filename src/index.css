@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  color: #111;
+  background: #fafafa;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+nav strong {
+  margin-right: 16px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a.active {
+  color: #000;
+  font-weight: 600;
+  border-bottom-color: #000;
+}
+
+main {
+  max-width: 1024px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+form, .stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+input, select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+input:disabled {
+  background: #f3f3f3;
+  color: #555;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #111;
+  background: #111;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #fff;
+  color: #111;
+}
+
+button.danger {
+  background: #c62828;
+  border-color: #c62828;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.error {
+  color: #c62828;
+  font-size: 0.8rem;
+}
+
+.banner {
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.banner.error {
+  background: #ffebee;
+  color: #b71c1c;
+}
+
+.banner.success {
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+
+.bill-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
